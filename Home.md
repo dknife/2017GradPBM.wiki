@@ -23,7 +23,7 @@
 
 ### 강의 노트
 
-[2장 기초 - 김동현]()
+[2장 기초 - 김동현](https://github.com/dknife/2017GradPBM/blob/master/Presentations/Chapter2_Basics_DHKim.pdf)
 
-[3장 충돌 - 현기우]()
+[3장 충돌 - 현기우](https://github.com/dknife/2017GradPBM/blob/master/Presentations/Chapter3_Collisions_GWHyun.pdf)
  
